@@ -40,7 +40,6 @@
 
 ```bash
 > EMAIL        :  madalitsosaulos@gmail.com
-> GITHUB       :  Madalitso-Saulos
 > LINKEDIN     :  Madalitso Saulos
 ```
 
