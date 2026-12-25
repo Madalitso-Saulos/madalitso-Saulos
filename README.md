@@ -9,7 +9,7 @@
 </p>
 </div>
 
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=17&pause=1000&color=FF7F7F&background=00000000&center=false&vCenter=true&width=600&lines=%24+Good@+--CYBERSECURITY;%24+Good@+--SOFTWARE-ENGINEERING;%24+Good@+--COMPUTER-NETWORKING;%24+Good@+--MENTORING" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=17&pause=1000&color=FF7F7F&background=00000000&center=false&vCenter=true&width=600&lines=%24+Good@+--CYBERSECURITY;%24+Good@+--SOFTWARE-ENGINEERING;%24+Good@+--COMPUTER-NETWORKING;;%24+Good@+--PROBLEM-SOLVING;%24+Good@+--MENTORING" alt="Typing SVG" />
 
 > Building secure, scalable, and innovative digital solutions through software engineering, networking, and cybersecurity.
 
